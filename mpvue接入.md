@@ -30,7 +30,7 @@ export default {
 ```
 
 ### 4. 绘制
-使用palette/card.js为painter导入数据
+以 palette/card.js 为例子导入 painter，demo 代码如下
 
 ```vue
 <template>
@@ -42,19 +42,12 @@ export default {
 
 <script>
 import Card from '../../palette/card'
-const card = new Card()
-const userInfo = {
- avatar: 'https://qhyxpicoss.kujiale.com/r/2017/12/04/L3D123I45VHNYULVSAEYCV3P3X6888_3200x2400.jpg@!70q'
-}
-
-const template = card.do(userInfo)
-const customStyle = 'margin-left:40rpx'
 
 export default {
  data () {
    return {
-     customStyle: customStyle,
-     template: template
+     customStyle: 'margin-left:40rpx',
+     template: new Card().palette()
    }
  },
  methods: {
@@ -70,11 +63,11 @@ export default {
 ```
 
 ## Q&A
-1, SyntaxError: Unexpected token export/import。
+- SyntaxError: Unexpected token export/import？
 
 es5用的是jsCommon，不支持import语法。开启项目设置的es6转es5即可。
 
-2,预览模式的真机在请求图片时网络错误？
+- 预览模式的真机在请求图片时网络错误？
 
 原因是预览模式下会校验域名。如果需要查看真机的效果，请使用远程调试模式，或者把图片的地址设为自己的安全域名下的地址。
 
