@@ -71,9 +71,11 @@ export default {
 
 ## Q&A
 1, SyntaxError: Unexpected token export/import。
+
 es5用的是jsCommon，不支持import语法。开启项目设置的es6转es5即可。
 
 2,预览模式的真机在请求图片时网络错误？
+
 原因是预览模式下会校验域名。如果需要查看真机的效果，请使用远程调试模式，或者把图片的地址设为自己的安全域名下的地址。
 
 demo地址：https://github.com/Kujiale-Mobile/Mpvue-Painter-Demo.git
