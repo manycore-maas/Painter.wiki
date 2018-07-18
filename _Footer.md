@@ -1,0 +1,1 @@
+demo地址：https://github.com/Kujiale-Mobile/Mpvue-Painter-Demo.git
